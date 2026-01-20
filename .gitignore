@@ -1,0 +1,93 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.env/
+.envrc/
+.venv/
+
+# =========================
+# Jupyter / Notebooks
+# =========================
+.ipynb_checkpoints/
+*.ipynb~
+
+# =========================
+# ML / Data / Models
+# =========================
+data/
+datasets/
+raw_data/
+processed_data/
+
+models/
+checkpoints/
+weights/
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# =========================
+# Logs & Outputs
+# =========================
+logs/
+*.log
+outputs/
+results/
+
+# =========================
+# Cache & Temporary files
+# =========================
+.cache/
+.tmp/
+*.tmp
+*.swp
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.local
+secrets.yaml
+config.yaml
+
+# =========================
+# Web / Backend (if any)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# OS-specific
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Deployment / Docker
+# =========================
+*.env.production
+docker-compose.override.yml
+touch data/.gitkeep
+dataset/

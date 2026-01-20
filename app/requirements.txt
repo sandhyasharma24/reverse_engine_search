@@ -1,0 +1,5 @@
+streamlit
+torch
+open-clip-torch
+pillow
+numpy
